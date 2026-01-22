@@ -1,0 +1,17 @@
+body{
+    text-align:center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow';
+}
+
+img{
+    width: 200px;
+    margin: 20;
+}
+
+button{
+    padding: 10px, 5px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+
